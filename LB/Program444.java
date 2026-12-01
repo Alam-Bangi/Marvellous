@@ -1,0 +1,18 @@
+package LB;
+
+import java.util.HashMap;
+
+public class Program444 {
+    public static void main(String[] args) {
+        HashMap<Integer, String> hobj = new HashMap<>();
+
+        hobj.put(11, "Amit");
+        hobj.put(12, "Sagar");
+        hobj.put(13, "Rohit");
+        hobj.put(14, "Pooja");
+
+        System.out.println(hobj);
+
+        System.out.println(hobj.get(13));           // Rohit
+    }
+}
